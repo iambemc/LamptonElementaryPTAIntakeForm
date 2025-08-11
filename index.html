@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lampton Elementary Student Intake Form</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-100">
+
+    <div class="container mx-auto p-4 sm:p-6 lg:p-8">
+        <div class="max-w-4xl mx-auto bg-white rounded-lg shadow-xl overflow-hidden">
+            <div class="p-6 sm:p-8 bg-blue-600 text-white">
+                <div class="flex items-center">
+                    <div>
+                        <h1 class="text-2xl sm:text-3xl font-bold">Lampton Elementary</h1>
+                        <p class="text-blue-200 mt-1">Student Intake Form - 2025-2026 School Year</p>
+                    </div>
+                </div>
+            </div>
+
+            <form id="intakeForm" class="p-6 sm:p-8 space-y-8">
+                <!-- Student Information -->
+                <div class="space-y-6">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">Student Information</h2>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="col-span-1">
+                            <label for="studentName" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input type="text" id="studentName" name="studentName" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        </div>
+                        <div class="col-span-1">
+                            <label for="studentDOB" class="block text-sm font-medium text-gray-700">Date of Birth</label>
+                            <input type="date" id="studentDOB" name="studentDOB" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        </div>
+                        <div class="col-span-1">
+                            <label for="gradeLevel" class="block text-sm font-medium text-gray-700">Upcoming Grade Level</label>
+                            <select id="gradeLevel" name="gradeLevel" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                                <option>Kindergarten</option>
+                                <option>1st Grade</option>
+                                <option>2nd Grade</option>
+                                <option>3rd Grade</option>
+                                <option>4th Grade</option>
+                                <option>5th Grade</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Parent/Guardian Information -->
+                <div class="space-y-6">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">Parent/Guardian Information</h2>
+                    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                        <!-- Parent 1 -->
+                        <div class="space-y-6 p-4 border rounded-lg">
+                            <h3 class="font-medium text-gray-700">Parent/Guardian 1</h3>
+                            <div>
+                                <label for="parent1Name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="parent1Name" name="parent1Name" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="parent1Relationship" class="block text-sm font-medium text-gray-700">Relationship to Student</label>
+                                <input type="text" id="parent1Relationship" name="parent1Relationship" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="parent1Phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="parent1Phone" name="parent1Phone" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="parent1Email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="parent1Email" name="parent1Email" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                        </div>
+                        <!-- Parent 2 -->
+                        <div class="space-y-6 p-4 border rounded-lg">
+                            <h3 class="font-medium text-gray-700">Parent/Guardian 2 (Optional)</h3>
+                            <div>
+                                <label for="parent2Name" class="block text-sm font-medium text-gray-700">Full Name</label>
+                                <input type="text" id="parent2Name" name="parent2Name" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="parent2Relationship" class="block text-sm font-medium text-gray-700">Relationship to Student</label>
+                                <input type="text" id="parent2Relationship" name="parent2Relationship" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="parent2Phone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                                <input type="tel" id="parent2Phone" name="parent2Phone" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                            <div>
+                                <label for="parent2Email" class="block text-sm font-medium text-gray-700">Email Address</label>
+                                <input type="email" id="parent2Email" name="parent2Email" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Emergency Contact -->
+                 <div class="space-y-6">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">Emergency Contact</h2>
+                     <p class="text-sm text-gray-600">Please provide a contact person other than the parents/guardians listed above.</p>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label for="emergencyName" class="block text-sm font-medium text-gray-700">Full Name</label>
+                            <input type="text" id="emergencyName" name="emergencyName" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        </div>
+                        <div>
+                            <label for="emergencyPhone" class="block text-sm font-medium text-gray-700">Phone Number</label>
+                            <input type="tel" id="emergencyPhone" name="emergencyPhone" required class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Medical Information -->
+                <div class="space-y-6">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">Medical Information</h2>
+                    <div>
+                        <label for="allergies" class="block text-sm font-medium text-gray-700">Allergies</label>
+                        <textarea id="allergies" name="allergies" rows="3" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="List any known allergies. If none, please write 'None'."></textarea>
+                    </div>
+                    <div>
+                        <label for="medications" class="block text-sm font-medium text-gray-700">Medications</label>
+                        <textarea id="medications" name="medications" rows="3" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="List any medications the student takes. If none, please write 'None'."></textarea>
+                    </div>
+                </div>
+                
+                <!-- Communication Preferences -->
+                <div class="space-y-4">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">Communication Preferences</h2>
+                    <p class="text-sm text-gray-600">How would you like to receive school-wide announcements and updates?</p>
+                    <div class="flex items-center space-x-4">
+                        <input id="commEmail" name="communication" type="checkbox" value="email" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                        <label for="commEmail" class="text-sm text-gray-700">Email</label>
+                    </div>
+                    <div class="flex items-center space-x-4">
+                        <input id="commText" name="communication" type="checkbox" value="text" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                        <label for="commText" class="text-sm text-gray-700">Text Message (SMS)</label>
+                    </div>
+                </div>
+
+                <!-- PTA / Volunteer Information -->
+                <div class="space-y-4">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">PTA / Volunteer Information</h2>
+                    <p class="text-sm text-gray-600">Our Parent Teacher Association (PTA) is vital to our school's success! Please let us know if you're interested in getting involved.</p>
+                    <div class="flex items-center space-x-4">
+                        <input id="ptaInterest" name="ptaInterest" type="checkbox" value="yes" class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500">
+                        <label for="ptaInterest" class="text-sm text-gray-700">Yes, I'm interested in learning more about the PTA.</label>
+                    </div>
+                    <div>
+                        <label for="volunteerInterests" class="block text-sm font-medium text-gray-700 mt-4">Volunteer Interests (Optional)</label>
+                        <textarea id="volunteerInterests" name="volunteerInterests" rows="3" class="mt-1 block w-full px-3 py-2 bg-white border border-gray-300 rounded-md shadow-sm focus:outline-none focus:ring-blue-500 focus:border-blue-500 sm:text-sm" placeholder="e.g., Classroom help, event planning, fundraising, library support, etc."></textarea>
+                    </div>
+                </div>
+
+                <!-- Consent -->
+                <div class="space-y-4">
+                    <h2 class="text-xl font-semibold text-gray-800 border-b pb-2">Consent & Agreements</h2>
+                    <div class="flex items-start space-x-4">
+                        <input id="photoConsent" name="photoConsent" type="checkbox" required class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500 mt-1">
+                        <label for="photoConsent" class="text-sm text-gray-700">I consent to my child being photographed for school-related activities and publications.</label>
+                    </div>
+                    <div class="flex items-start space-x-4">
+                        <input id="handbookAck" name="handbookAck" type="checkbox" required class="h-4 w-4 text-blue-600 border-gray-300 rounded focus:ring-blue-500 mt-1">
+                        <label for="handbookAck" class="text-sm text-gray-700">I acknowledge that I have received and read the school handbook.</label>
+                    </div>
+                </div>
+
+                <!-- Submission -->
+                <div class="pt-6 border-t">
+                    <button type="submit" id="submitBtn" class="w-full flex justify-center py-3 px-4 border border-transparent rounded-md shadow-sm text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-blue-500 disabled:bg-gray-400">
+                        Submit Information
+                    </button>
+                </div>
+            </form>
+
+            <!-- Success Message -->
+            <div id="successMessage" class="hidden p-8 text-center">
+                 <svg class="mx-auto h-12 w-12 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <h3 class="mt-4 text-2xl font-semibold text-gray-800">Thank You!</h3>
+                <p class="mt-2 text-gray-600">Your information has been submitted successfully. We look forward to a great school year!</p>
+            </div>
+        </div>
+    </div>
+
+    <script type="module">
+        // Firebase Imports
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, addDoc, serverTimestamp, setLogLevel } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        // --- Global Variables ---
+        let app, auth, db;
+        // The __app_id is a global variable provided by the environment.
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'default-app-id';
+
+        // --- Firebase Initialization and Authentication ---
+        async function initializeFirebase() {
+            try {
+                // The __firebase_config and __initial_auth_token are global variables provided by the environment.
+                if (typeof __firebase_config === 'undefined') {
+                    console.error("Firebase config is not defined. Cannot initialize Firebase.");
+                    return;
+                }
+                const firebaseConfig = JSON.parse(__firebase_config);
+                app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+                setLogLevel('debug'); // Enable detailed Firebase logging for debugging.
+
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                    console.log("Successfully signed in with custom token.");
+                } else {
+                    await signInAnonymously(auth);
+                    console.log("Successfully signed in anonymously.");
+                }
+            } catch (error) {
+                console.error("Firebase initialization or authentication failed:", error);
+            }
+        }
+
+        // --- Initialize Firebase on script load ---
+        initializeFirebase();
+
+        const intakeForm = document.getElementById('intakeForm');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMessage = document.getElementById('successMessage');
+
+        intakeForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            // Ensure authentication is complete before submitting data
+            if (!auth || !auth.currentUser) {
+                console.error("Authentication not complete. Cannot submit form.");
+                // Optionally, display a message to the user here.
+                return;
+            }
+
+            submitBtn.disabled = true;
+            submitBtn.textContent = 'Submitting...';
+
+            try {
+                // Get form data
+                const formData = new FormData(intakeForm);
+                const studentData = {
+                    studentName: formData.get('studentName'),
+                    studentDOB: formData.get('studentDOB'),
+                    gradeLevel: formData.get('gradeLevel'),
+                    parent1: {
+                        name: formData.get('parent1Name'),
+                        relationship: formData.get('parent1Relationship'),
+                        phone: formData.get('parent1Phone'),
+                        email: formData.get('parent1Email'),
+                    },
+                    parent2: {
+                        name: formData.get('parent2Name') || null,
+                        relationship: formData.get('parent2Relationship') || null,
+                        phone: formData.get('parent2Phone') || null,
+                        email: formData.get('parent2Email') || null,
+                    },
+                    emergencyContact: {
+                        name: formData.get('emergencyName'),
+                        phone: formData.get('emergencyPhone'),
+                    },
+                    medical: {
+                        allergies: formData.get('allergies'),
+                        medications: formData.get('medications'),
+                    },
+                    communicationPreferences: formData.getAll('communication'),
+                    pta: {
+                        interest: formData.get('ptaInterest') === 'on',
+                        volunteerInterests: formData.get('volunteerInterests') || null
+                    },
+                    consent: {
+                        photo: formData.get('photoConsent') === 'on',
+                        handbook: formData.get('handbookAck') === 'on',
+                    },
+                    submissionTimestamp: serverTimestamp()
+                };
+
+                // Save to Firestore using the correct path structure
+                const collectionPath = `artifacts/${appId}/public/data/studentIntake`;
+                const docRef = await addDoc(collection(db, collectionPath), studentData);
+                console.log("Document written with ID: ", docRef.id, "to collection:", collectionPath);
+
+                // Show success message
+                intakeForm.classList.add('hidden');
+                successMessage.classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Error adding document: ", error);
+                // In case of an error, re-enable the button so the user can try again.
+                submitBtn.disabled = false;
+                submitBtn.textContent = 'Submit Information';
+            }
+        });
+    </script>
+</body>
+</html>
